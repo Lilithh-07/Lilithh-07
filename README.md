@@ -12,4 +12,4 @@ I learned that old backups aren't always worth trusting.
 
 <!-- backup_2024: Tm90aGluZyB1c2VmdWwgaGVyZS4= -->
 
-<!-- backup_2026: VGhlIHF1aWV0IHJlcG9zaXRvcnkgaXMgY2FsbGVkIG1vb25sb2cuIFJlYWQgb2xkX25vdGVzLnR4dC4= -->
+<!-- backup_2026: VGhlIHF1aWV0IHJlcG9zaXRvcnkgaXMgY2FsbGVkIG1vb25sb2c= -->
